@@ -1,0 +1,37 @@
+{
+  "source_repository": "local RTC-SDD research workspace",
+  "upstream_repository": "https://github.com/JunXue-tech/RTC-SDD",
+  "upstream_commit": "bb68fcb57672439180b791c43f4496e924efc3c1",
+  "original_files_sha256": {
+    "src/rtc_sdd/common.py": "341e61e2c6536790a0c9e0bf583a6c9fcb1105d117467714456eabf19efbbbae",
+    "src/rtc_sdd_noise_frontend_preparation.py": "e68edaef4da82aa97d333573a0b0debb0e8d4e8d016f3e2600acef951d1f4b21",
+    "src/rtc_sdd_exp008/model.py": "a72d35c3cd6a9d4caf56093823757ee8ab2d77737c2a8c82f1ff09b8d893f29f",
+    "src/rtc_sdd/train.py": "a7a9d41c8f7a90498e4c804ab61af032ea82607f270e4a2b9825b00f6d551349",
+    "src/rtc_sdd_arch_candidates/large_frontend.py": "6c04bcfd2cde7fc08627950325a126d11415c20adf4cf4910e812222944e58f7",
+    "src/rtc_sdd_exp007/features.py": "456da89fa743b8976596193df4b7140ec4c499b41eba08537316be627c4cdd7a",
+    "src/rtc_sdd_followup/model.py": "f487f418fc246b9790743a327b5970c437db3dc698ab62f99f33749c1830962a",
+    "src/rtc_sdd_dual_scratch/model.py": "4a77082845cb031211edc3125e2e7c447c10b87bfdc5a098b55cf9786dcaff3a",
+    "src/rtc_sdd/augmentation.py": "721d132860413272b3567d32a6484d7bc6f3115cb30f218b669ae88c97143bf3",
+    "src/rtc_sdd/combo_augmentation.py": "19d1e7a6454f38fddbda242062322be62b4d2f1c9eacae12d73cad95b57a0d56",
+    "src/rtc_sdd/g3_pcl_full/data.py": "566bd73660d6a763a21e639aaad5cd60d706c06f2cef1e60b4ce298c5165d001",
+    "src/rtc_sdd_fulltrain_v1/data.py": "da8f755a4dbc5f8fea6826b10e26fd2646ac2050ca4068f21dfa34957d4d8942",
+    "src/rtc_sdd/material_expansion.py": "99044d6b67fa45a157c7e4fe011d4d0e5864611552946316be1c4ac1dd89f7c2",
+    "src/rtc_sdd_exp007_coverage/data.py": "40d2367d8d7fd7a3929b7e93e063870d85f639bd8e7ea085bad3456244fe995b",
+    "src/rtc_sdd_exp008/data.py": "b6558ee9734cfca1680bb16173f1d0c58344bc8e45a80f4755eb441472f6cb14",
+    "src/rtc_sdd_window_validation/core.py": "6354859a108fe4fd66644685d96981e6837e8f0038f5b5077565ef4e1a61bbec",
+    "src/rtc_sdd/metrics.py": "0bd546e511653e51490819e24eb5ddada1dbcdfb86fc62ac5081fd467041f241",
+    "src/rtc_sdd/train_val_split.py": "3d08df85f8e57550867c3517abc3beaed16c5dad199f937f801d7c42ab8d575c",
+    "src/rtc_sdd_exp008/runtime.py": "9b07b3678969aefee6e3202dbd982d9b2b4289cff500f0b70b4fb228bb2ed511",
+    "src/rtc_sdd/noisy.py": "dcd24bc23d6ecd56e990017d12ce31f8e00637040643a33d231ee2a2ba88ed3e",
+    "src/rtc_sdd/experiment_eval.py": "36102968aa2cd2e881bf15604a1ea400b032a8da9ed323a45f510fce2aadf3b5",
+    "src/rtc_sdd_exp007_coverage/real_validation.py": "e269c5ce7e495b9b6dff5f2cc7a8875ad1256345140bcab65da81fda9e373e4b",
+    "src/rtc_sdd_window_validation/data.py": "8cb311ec9fab03c22548d736597dc9f5a595058f74245d8e3e48decf2a947b80",
+    "src/rtc_sdd_weight_average.py": "ebbed850b5c6c438a1197bb58262d14d91354629eb10cbd055ed3ce23c9cd426"
+  },
+  "adaptations": [
+    "Module paths and headers reorganized; unused historical experiment imports removed.",
+    "AASIST loader and portable command-line workflows are release adapters.",
+    "Split generator provenance paths/defaults changed; selection algorithm unchanged.",
+    "No original training source or frozen contract was modified."
+  ]
+}

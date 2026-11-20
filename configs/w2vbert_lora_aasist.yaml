@@ -1,0 +1,109 @@
+# Reference mainline hyperparameters; replace deployment paths and manifest identities.
+seed: 42
+threshold: 0.5
+sample_rate: 16000
+cut_samples: 64600
+class_weights:
+- 0.1
+- 0.9
+noise_factor: 1.5
+expanded_probability: 0.35
+legacy_probability: 0.2625
+lora:
+  rank: 8
+  alpha: 16.0
+  seed: 7403
+  targets:
+  - linear_q
+  - linear_v
+encoder_layerdrop: 0.0
+gradient_checkpointing: true
+gradient_checkpointing_use_reentrant: false
+precision: bf16
+logical_batch_size: 32
+micro_batch_size: 32
+eval_micro_batch_size: 4
+train_workers: 4
+eval_workers: 4
+warmup_epochs: 2
+minimum_epochs: 30
+max_epochs: 50
+early_stop_patience: 12
+early_stop_min_delta: 0.001
+clean_guard_max_drop: 0.005
+proxy_guard_max_drop: 0.0
+lora_lr: 5.0e-05
+backend_warmup_lr: 0.0001
+backend_lr: 5.0e-05
+adaptation_warmup_updates: 1000
+lr_floor_ratio: 0.1
+weight_decay: 0.0001
+gradient_clip_norm: 5.0
+log_interval: 20
+checkpoint_interval: 250
+minimum_free_gib: 10.0
+atomic_resume_reserve_gib: 2.0
+pretrained_sha256: eb890c9660ed6e3414b6812e27257b8ce5454365d5490d3ad581ea60b93be043
+validation_window: first_last
+architecture: aasist
+output_dir: artifacts/runs/w2vbert_lora_aasist
+data_root: data/RTCFake/data
+split_dir: artifacts/splits/train_val_v1
+split_manifest_sha256: REPLACE_WITH_REGENERATED_MANIFEST_SHA256
+pretrained_directory: pretrained/w2v-bert-2.0
+native_manifest: artifacts/manifests/native_dev.json
+native_manifest_sha256: REPLACE_WITH_NATIVE_MANIFEST_SHA256
+real_protocol_dir: artifacts/validation/real_material
+real_protocol_identity: REPLACE_WITH_REAL_PROTOCOL_IDENTITY
+device: cuda:0
+reference_metrics:
+  clean: 0.9933880712273416
+  noisy: 0.8956977412586411
+  proxy: 0.9250048402492512
+base:
+  baseline_dir: baseline
+  aasist_source_sha256: 081f591f9fb8cf056342ee55dbe0765cb07ec2c714910327fbf0b3c0abe6101e
+  rawboost:
+    algo: 5
+    nBands: 5
+    minF: 20
+    maxF: 8000
+    minBW: 100
+    maxBW: 1000
+    minCoeff: 10
+    maxCoeff: 100
+    minG: 0
+    maxG: 0
+    minBiasLinNonLin: 5
+    maxBiasLinNonLin: 20
+    N_f: 5
+    P: 10
+    g_sd: 2
+    SNRmin: 10
+    SNRmax: 40
+  augmentation:
+    arm: G3_MIX
+    probability_offline: 0.35
+    snr_db:
+    - 5
+    - 25
+    opus_bitrates:
+    - 16000
+    - 24000
+    - 32000
+    - 48000
+    mix_weight:
+    - 0.05
+    - 0.2
+    assets_manifest: artifacts/materials/legacy_manifest.json
+    assets_manifest_sha256: REPLACE_WITH_LEGACY_MANIFEST_SHA256
+    composition: rtc_combo_v1
+    rir_probability: 0.5
+    codec_probability: 0.5
+    mix_probability: 0.5
+    apm_input_gain: 0.5
+materials:
+  new_noise_probability: 0.5
+  measured_rir_probability: 0.5
+  manifest: artifacts/materials/expanded_manifest.json
+  manifest_sha256: REPLACE_WITH_EXPANDED_MANIFEST_SHA256

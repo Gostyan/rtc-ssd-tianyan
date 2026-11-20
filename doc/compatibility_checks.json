@@ -1,0 +1,30 @@
+{
+  "checked_at_beijing": "2026-11-20",
+  "cpu_unit_tests": 51,
+  "synthetic_best_checkpoint_compatibility": {
+    "logits_exact": true,
+    "mutable_tensors_exact": true,
+    "lora_parameters": 786432,
+    "formal_training_updates": 0,
+    "hidden_audio_read": false
+  },
+  "split_jsonl_byte_comparison": {
+    "train_rows.jsonl": {
+      "same_bytes": true,
+      "sha256": "2ad26c77ed07b728cfb93847c7769755c6f1bfd9152fcaf793c07ecf83d3fb71"
+    },
+    "val_rows.jsonl": {
+      "same_bytes": true,
+      "sha256": "ff1e5462d740990aa5a857f45fe1edc826d6ed4788f36595f916a8ca50ad9877"
+    },
+    "train_pairs.jsonl": {
+      "same_bytes": true,
+      "sha256": "ebaf1342cd2f2cb0f9e78086c4161a1923e6c0b9634ac6068480ef7f01eab18a"
+    },
+    "val_pairs.jsonl": {
+      "same_bytes": true,
+      "sha256": "2ff2bebc43bf13dc4437ad39878d178e3e1f8110dad5786655d1c18a48397771"
+    }
+  },
+  "full_release_retraining": false
+}

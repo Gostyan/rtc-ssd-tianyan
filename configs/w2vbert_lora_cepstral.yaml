@@ -1,0 +1,8 @@
+# Exploratory two-branch scratch recipe, not a demonstrated improvement.
+extends: w2vbert_lora_aasist.yaml
+architecture: dual_cepstral
+output_dir: artifacts/runs/w2vbert_lora_cepstral
+fusion_seed: 7404
+fusion_lr: 0.0001
+minimum_epochs: 18
+max_epochs: 18
